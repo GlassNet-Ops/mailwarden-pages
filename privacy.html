@@ -1,28 +1,59 @@
-Privacy Policy
-Glass Network Mailwarden · last updated 7 November 2026
-← Back to Glass Network Mailwarden
-1. Who this covers
-Glass Network Mailwarden is a personal, single-user application. Its only user is its owner and operator, who is also the only person whose data it ever touches. It is not offered to the public, has no account system, and processes no other person's data.
-2. What data is accessed
-With the owner's explicit Google authorisation, the application accesses the owner's own Gmail mailbox, specifically:
-	•	Message metadata — sender, subject, date and Gmail labels — used to decide whether a message is unwanted.
-	•	Message content — read only for messages from a small, explicitly configured list of senders, and only to extract factual details the owner wants summarised.
-	•	Mail settings — read to understand the mailbox's existing label and filter structure.
-3. What the application does with it
-It applies rules the owner wrote. A message may be left untouched, moved to Gmail's Trash, or labelled and removed from the inbox for later review. All of these are reversible by the owner from Gmail itself.
-The application does not request or hold permission to permanently delete mail, and does not request permission to send mail. It cannot speak as the owner.
-4. What is stored, and for how long
-Mail content is processed in memory during a run and is not written to durable storage. The application retains only a short operational log of the actions it took — for example "moved 3 messages to Trash" — so that the owner can audit it. Authorisation credentials are stored on the owner's own server, readable only by the system account that runs the application.
-5. What is shared
-Nothing. There is no third-party recipient of any kind. The application has no analytics, no advertising, no telemetry, no cloud storage and no external integrations other than Google's own Gmail API, which is the source of the data rather than a recipient of it. Data is never sold, rented or transferred.
-6. Where processing happens
-Entirely on hardware physically located in the owner's home. Data is not processed on rented infrastructure or by any external provider.
-7. Google API Services User Data Policy
-This application's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Google user data is used only to provide the mail-triage function described above, is not transferred to others, is not used for advertising, and is not read by humans other than the owner.
-8. Revoking access
-The owner can revoke this application's access at any time from the Google Account permissions page, which immediately and permanently ends its ability to read or modify the mailbox.
-9. Retention and deletion
-Because no mail content is retained, there is nothing to delete beyond the operational log and the stored credential, both of which the owner can remove from his own server at will.
-10. Contact
-Enquiries about this policy: Cian.Mattern@gmail.com
-Glass Network Mailwarden · a personal project, operated by its sole user.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy &middot; Glass Network Mailwarden</title>
+<style>
+    body{max-width:46rem;margin:3rem auto;padding:0 1.25rem;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1a1a1a;background:#fff}
+    h1{font-size:1.75rem;margin-bottom:.25rem} h2{font-size:1.15rem;margin-top:2rem}
+    .sub{color:#666;margin-top:0} code{background:#f4f4f5;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+    footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e5e5e5;color:#666;font-size:.9rem}
+    a{color:#0b5fff}
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="sub">Glass Network Mailwarden &middot; last updated 7 November 2026</p>
+
+<p><a href="index.html">&larr; Back to Glass Network Mailwarden</a></p>
+
+<h2>1. Who this covers</h2>
+<p>Glass Network Mailwarden is a personal, single-user application. Its only user is its owner and operator, who is also the only person whose data it ever touches. It is not offered to the public, has no account system, and processes no other person's data.</p>
+
+<h2>2. What data is accessed</h2>
+<p>With the owner's explicit Google authorisation, the application accesses the owner's own Gmail mailbox, specifically:</p>
+<ul>
+  <li><strong>Message metadata</strong> — sender, subject, date and Gmail labels — used to decide whether a message is unwanted.</li>
+  <li><strong>Message content</strong> — read only for messages from a small, explicitly configured list of senders, and only to extract factual details the owner wants summarised.</li>
+  <li><strong>Mail settings</strong> — read to understand the mailbox's existing label and filter structure.</li>
+</ul>
+
+<h2>3. What the application does with it</h2>
+<p>It applies rules the owner wrote. A message may be left untouched, moved to Gmail's Trash, or labelled and removed from the inbox for later review. All of these are reversible by the owner from Gmail itself.</p>
+<p>The application does <strong>not</strong> request or hold permission to permanently delete mail, and does not request permission to send mail. It cannot speak as the owner.</p>
+
+<h2>4. What is stored, and for how long</h2>
+<p>Mail content is processed in memory during a run and is not written to durable storage. The application retains only a short operational log of the actions it took — for example "moved 3 messages to Trash" — so that the owner can audit it. Authorisation credentials are stored on the owner's own server, readable only by the system account that runs the application.</p>
+
+<h2>5. What is shared</h2>
+<p>Nothing. There is no third-party recipient of any kind. The application has no analytics, no advertising, no telemetry, no cloud storage and no external integrations other than Google's own Gmail API, which is the source of the data rather than a recipient of it. Data is never sold, rented or transferred.</p>
+
+<h2>6. Where processing happens</h2>
+<p>Entirely on hardware physically located in the owner's home. Data is not processed on rented infrastructure or by any external provider.</p>
+
+<h2>7. Google API Services User Data Policy</h2>
+<p>This application's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is used only to provide the mail-triage function described above, is not transferred to others, is not used for advertising, and is not read by humans other than the owner.</p>
+
+<h2>8. Revoking access</h2>
+<p>The owner can revoke this application's access at any time from the <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account permissions page</a>, which immediately and permanently ends its ability to read or modify the mailbox.</p>
+
+<h2>9. Retention and deletion</h2>
+<p>Because no mail content is retained, there is nothing to delete beyond the operational log and the stored credential, both of which the owner can remove from his own server at will.</p>
+
+<h2>10. Contact</h2>
+<p>Enquiries about this policy: <a href="mailto:Cian.Mattern@gmail.com">Cian.Mattern@gmail.com</a></p>
+
+<footer>Glass Network Mailwarden &middot; a personal project, operated by its sole user.</footer>
+</body>
+</html>
