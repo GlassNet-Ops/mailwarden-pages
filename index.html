@@ -1,15 +1,39 @@
-Glass Network Mailwarden
-A private, single-user mail triage tool. Not a product, not offered to the public.
-What this application does
-Glass Network Mailwarden is a personal automation that the owner runs on his own home server to keep his own Gmail inbox tidy. Once a day it reads the owner's inbox, compares each message against a short list of rules the owner wrote himself, and then does one of three things: leaves the message alone, moves obvious spam and telemarketing to Gmail's Trash, or applies a dated Quarantine/ label and removes the message from the inbox so it can be reviewed later and released or discarded.
-It also produces a short daily summary of what it did, so the owner can audit every action it took.
-How it uses Google user data
-The application requests the narrowest Gmail permissions that let it do that job: permission to read mail, permission to apply and remove labels and move mail to Trash, and permission to read basic mail settings. It deliberately does not request permission to permanently delete mail, and it deliberately does not request permission to send mail. Nothing it does is irreversible — mail it files can always be recovered by the owner.
-There is exactly one user: the owner of the application. It is not published for use by anyone else, it has no sign-up, and it has no other users whose data it could process.
-Where the data goes
-Nowhere. The application runs entirely on hardware in the owner's home. It does not transmit mail content to any third party, it has no analytics, no advertising, and no external service dependencies beyond Google's own Gmail API. Mail content is not retained after a run completes.
-Privacy and terms
-Full detail, including exactly what is accessed and what is retained, is in the privacy policy.
-Contact
-Questions about this application or its use of data: Cian.Mattern@gmail.com
-Glass Network Mailwarden · a personal project, operated by its sole user.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glass Network Mailwarden</title>
+<meta name="description" content="A single-user personal tool that sorts and files the owner's own Gmail inbox on his own hardware.">
+<style>
+    body{max-width:46rem;margin:3rem auto;padding:0 1.25rem;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#1a1a1a;background:#fff}
+    h1{font-size:1.75rem;margin-bottom:.25rem} h2{font-size:1.15rem;margin-top:2rem}
+    .sub{color:#666;margin-top:0} code{background:#f4f4f5;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+    footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #e5e5e5;color:#666;font-size:.9rem}
+    a{color:#0b5fff}
+</style>
+</head>
+<body>
+<h1>Glass Network Mailwarden</h1>
+<p class="sub">A private, single-user mail triage tool. Not a product, not offered to the public.</p>
+
+<h2>What this application does</h2>
+<p>Glass Network Mailwarden is a personal automation that the owner runs on his own home server to keep his own Gmail inbox tidy. Once a day it reads the owner's inbox, compares each message against a short list of rules the owner wrote himself, and then does one of three things: leaves the message alone, moves obvious spam and telemarketing to Gmail's Trash, or applies a dated <code>Quarantine/</code> label and removes the message from the inbox so it can be reviewed later and released or discarded.</p>
+<p>It also produces a short daily summary of what it did, so the owner can audit every action it took.</p>
+
+<h2>How it uses Google user data</h2>
+<p>The application requests the narrowest Gmail permissions that let it do that job: permission to read mail, permission to apply and remove labels and move mail to Trash, and permission to read basic mail settings. It deliberately does <strong>not</strong> request permission to permanently delete mail, and it deliberately does not request permission to send mail. Nothing it does is irreversible — mail it files can always be recovered by the owner.</p>
+<p>There is exactly one user: the owner of the application. It is not published for use by anyone else, it has no sign-up, and it has no other users whose data it could process.</p>
+
+<h2>Where the data goes</h2>
+<p>Nowhere. The application runs entirely on hardware in the owner's home. It does not transmit mail content to any third party, it has no analytics, no advertising, and no external service dependencies beyond Google's own Gmail API. Mail content is not retained after a run completes.</p>
+
+<h2>Privacy and terms</h2>
+<p>Full detail, including exactly what is accessed and what is retained, is in the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions about this application or its use of data: <a href="mailto:Cian.Mattern@gmail.com">Cian.Mattern@gmail.com</a></p>
+
+<footer>Glass Network Mailwarden &middot; a personal project, operated by its sole user.</footer>
+</body>
+</html>
